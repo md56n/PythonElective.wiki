@@ -2,8 +2,7 @@
 We had to write 8 programs to test our Python knowledge
 
 # II.   Objectives
-* Write a program to find a longest substring without repeating characters from 
-a given string input from the console.
+* Write a program to find a longest substring without repeating characters from a given string input from the console.
 * Suppose you have a list of tuples. Create a dictionary with keys as names and values as list of (subjects, marks) in sorted order.
 * Write  a  python  program  to  create  a Library Management System.
 * Go  to https://scikit-learn.org/stable/modules/clustering.html#clustering and fetch comparison of the clustering algorithms in scikit-learn.
@@ -17,9 +16,18 @@ model  using  RMSE  and  R2  and  also  report  if  you  saw  any  improvement
 before and after the EDA.
 
 # III.  Approaches/Methods
+We used our knowledge from class to write programs completing each of these objectives.
 
 # IV.   Workflow
+
+
 # V.    Datasets (if applicable)
+
+
 # VI.   Parameters
+
+
 # VII.  Evaluation & Discussion
+
+
 # VIII. Conclusion
